@@ -15,6 +15,6 @@ export const fetchAlbums = async (): Promise<Album[]> => {
         { id: 2, title: "Album Two", artist: "Artist B", year: 2002 },
         { id: 3, title: "Album Three", artist: "Artist C", year: 2003 },
       ]);
-    }, 5000);
+    }, 1000);
   });
 };
