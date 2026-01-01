@@ -5,7 +5,7 @@ import { Suspense } from "react";
 export default function Page() {
   return (
     <>
-      <h1>Welcome to the Music Library</h1>
+      <h1 className="text-lg underline">Welcome to the Music Library</h1>
       <Suspense fallback={<div>Loading albums...</div>}>
         <Albums />
       </Suspense>

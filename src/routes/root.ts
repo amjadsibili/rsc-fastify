@@ -51,7 +51,11 @@ const root: FastifyPluginAsync = async (fastify, opts): Promise<void> => {
             name: "viewport",
             content: "width=device-width, initial-scale=1.0",
           }),
-          createElement("title", null, "Testing from fastify")
+          createElement("title", null, "Testing from fastify"),
+          createElement("script", {
+            src: "https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4",
+            type: "text/javascript",
+          })
         ),
         createElement(
           "body",
@@ -110,7 +114,11 @@ const root: FastifyPluginAsync = async (fastify, opts): Promise<void> => {
             name: "viewport",
             content: "width=device-width, initial-scale=1.0",
           }),
-          createElement("title", null, "Testing from fastify")
+          createElement("title", null, "Testing from fastify"),
+          createElement("script", {
+            src: "https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4",
+            type: "text/javascript",
+          })
         ),
         createElement(
           "body",
