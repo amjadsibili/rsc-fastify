@@ -4,12 +4,12 @@ import { Suspense } from "react";
 
 export default function Page() {
   return (
-    <div>
+    <>
       <h1>Welcome to the Music Library</h1>
       <Suspense fallback={<div>Loading albums...</div>}>
         <Albums />
       </Suspense>
-    </div>
+    </>
   );
 }
 

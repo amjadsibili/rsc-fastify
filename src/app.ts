@@ -16,12 +16,23 @@ const buildReactApp = async () => {
   const appDir = join(__dirname, "..", "src", "app");
   const buildDir = join(__dirname, "build");
 
+  // Build server component (page.tsx)
   await esbuild({
     bundle: true,
     format: "esm",
     logLevel: "error",
     entryPoints: [join(appDir, "page.tsx")],
     outdir: buildDir,
+  });
+
+  // Build client bundle (_client.tsx)
+  await esbuild({
+    bundle: true,
+    format: "esm",
+    logLevel: "error",
+    entryPoints: [join(appDir, "_client.tsx")],
+    outdir: buildDir,
+    platform: "browser",
   });
 };
 
